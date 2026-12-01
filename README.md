@@ -34,8 +34,5 @@ This repository provides direct access to six independently maintained project r
 ## Authors
 
 - **Pratiyusha Kanungo**
-- **Mohit Kumar**
-- **Soumyajit Kuila**
-- **Shahid Abdul Farhad**
 
 *Machine Learning with Python Programming (MLPWP)*
